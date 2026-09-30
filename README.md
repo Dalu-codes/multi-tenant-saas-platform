@@ -7,9 +7,9 @@ A production-live, fully containerized Multi-Tenant Software-as-a-Service (SaaS)
 
 ## 🚀 Live Cloud Deployment
 
-- **Production Code Repository:** [https://github.com](https://github.com/Dalu-codes/multi-tenant-saas-platform.git)
+- **Production Code Repository:** [https://github.com/Dalu-codes/multi-tenant-saas-platform.git](https://github.com/Dalu-codes/multi-tenant-saas-platform.git)
 - **Production User Interface:** [https://multi-tenant-saas-platform.vercel.app](https://multi-tenant-saas-platform.vercel.app)
-- **Production API Gateway (Health Check):** [https://onrender.com](https://multi-tenant-saas-platform-fxtc.onrender.com)
+- **Production API Gateway (Health Check):** [https://multi-tenant-saas-platform-fxtc.onrender.com](https://multi-tenant-saas-platform-fxtc.onrender.com)
 
 ---
 
@@ -90,7 +90,6 @@ Map these environment tokens inside your IDE's Run/Debug Configuration profile v
 ```properties
 DB_URL=jdbc:postgresql://localhost:5432/multitenant_db
 DB_USER=postgres
-DB_PASSWORD=root
 ```
 
 ### 3. Execution Commands
