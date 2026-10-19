@@ -8,9 +8,6 @@ interface DashboardProps {
 
 // ---------------------------------------------------------------------------
 // Design System Token Map
-// Sizes are kept in plain px on purpose (not rem): a component that ships
-// into a host app shouldn't inherit whatever root font-size the host page
-// sets. That mismatch is what made the last version render ~40% too large.
 // ---------------------------------------------------------------------------
 const colors = {
   blue50: '#ebeff0',
@@ -23,9 +20,6 @@ const colors = {
   blue700: '#244149',
   blue800: '#1c3339', // Heavy dark core
   blue900: '#15272b', // Deep text / neutral
-  // No red exists in the provided palette. Errors need one for contrast
-  // reasons (blue alone can't signal "something failed"); flagging this as
-  // a gap to add to the design system rather than inventing a token silently.
   errorText: '#b3261e',
   errorBg: '#fdecea',
 };
@@ -40,7 +34,7 @@ const type = {
 };
 
 const FONT = "'Poppins', sans-serif";
-const RADIUS = '8px'; // one radius token reused everywhere: inputs, buttons, cards
+const RADIUS = '8px'; 
 
 const WORKSPACES = [
   { id: 'company-a', label: 'Company A workspace' },
